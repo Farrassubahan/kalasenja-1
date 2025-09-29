@@ -1,0 +1,19 @@
+
+RewriteEngine On
+
+
+RewriteBase /
+
+
+RewriteRule ^(.*)$ / [R=301,L]
+
+
+php_value upload_max_filesize 50M
+php_value post_max_size 50M
+php_value max_execution_time 300
+
+RewriteCond %{REQUEST_URI} !^/$
+RewriteRule ^(.*)$ / [R=301,L]
+
+
+RewriteRule ^([a-zA-Z0-9_-]+)$ $1.php [L]

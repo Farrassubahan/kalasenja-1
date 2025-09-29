@@ -1,0 +1,407 @@
+/* Reset dan Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    background-color: #1a1b23;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+}
+
+
+/* Kontainer Utama */
+.container {
+    display: flex; /* Menggunakan Flexbox */
+    flex-direction: row; /* Elemen diatur secara horizontal */
+    height: 100vh; /* Tinggi penuh layar */
+    width: 100%; /* Lebar penuh layar */
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 7rem; /* Sidebar tetap berukuran tetap */
+    background-color: #22242f;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 0;
+    gap: 3rem  ;
+    border-radius: 0rem 2rem 2rem 0rem;
+}
+
+.sidebar-icon {
+    width: 60px;
+    height: 60px;
+    background-color: #2a2d3a;
+    border-radius: 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.sidebar-icon.active {
+    background-color: #0073FF;
+    color: white;
+}
+
+.sidebar-icon:hover {
+    background-color: #0055bc;
+    color: white;
+}
+
+/* Mobile Navbar */
+.mobile-navbar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 4rem;
+    background-color: #2a2d3a;
+    padding: 1rem 0;
+    display: flex;
+    justify-content: space-around;
+    box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    display: none;
+}
+
+.mobile-icon {
+    color: #fff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.mobile-icon.active {
+    color: #0073FF;
+}
+
+.mobile-icon:hover {
+    color: #0061d8;
+}
+
+
+/* Dashboard Section */
+.content-section {
+    flex-grow: 1; /* Mengisi seluruh ruang yang tersisa */
+    background-color: #1a1b23;
+    display: none;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    overflow-y: auto; /* Scroll jika konten terlalu banyak */
+}
+
+.content-section.active {
+    display: block; /* Tampilkan hanya halaman yang aktif */
+}
+
+/* Bagian Header */
+header {
+    padding: 1rem;
+    border-radius: 1rem;
+    margin-bottom: 2rem;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.profile-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.container-menu-nav {
+    display: flex;
+    flex-direction: column;
+}
+.menu-nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.search-bar {
+    background-color: #2a2d3a;
+    border: none;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    color: white;
+    width: 20rem;
+    margin-bottom: 1rem;
+}
+
+/* Navigasi */
+nav {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+}
+
+nav a.active {
+    color: #ff6b6b;
+    border-bottom: 2px solid #ff6b6b;
+}
+
+/* Grid Dishes */
+.dishes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.dish-card {
+    background-color: #22242f;
+    border-radius: 1rem;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.dish-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+@media (max-width: 600px) {
+    .dishes-grid {
+        grid-template-columns: repeat(auto-fill, minmax(125px, 1fr)); /* Two times smaller */
+    }
+
+    .dish-img {
+        width: 75px; /* 2x smaller for mobile */
+        height: 75px; /* 2x smaller for mobile */
+    }
+   }
+
+/* Tombol Tambah Keranjang */
+.add-cart-btn {
+    background-color: #FF8C00;
+    color: white;
+    border: none;
+    padding: 0.5rem 1.5rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+.price {
+    color: rgb(27, 194, 27);
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+.cart-item .remove-item-btn {
+    background: none;
+    border: none;
+    color: #FF8C00;
+    font-size: 1.5rem;
+    cursor: pointer;
+    top: 0.5rem;
+    right: 0.5rem;
+    transition: color 0.3s ease;
+}
+
+.cart-item .remove-item-btn:hover {
+    color: #d07200;
+}
+@media (max-width: 768px) {
+    /* Responsif untuk Mobile */
+    .sidebar {
+        display: none; /* Sembunyikan sidebar di mobile */
+    }
+
+    .mobile-navbar {
+        display: flex; /* Tampilkan navbar di mobile */
+    }
+}
+
+/* History Order */
+.history-order{
+    display: flex;
+    flex-direction:column;
+    justify-content:center;
+}
+.top-bar-order{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+/* Sales Report */
+.stats-header{
+    display: flex;
+    flex-direction:column;
+    justify-content:center;
+}
+.top-bar-stats{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.divider {
+    border: none;
+    border-top: 2px solid #ccc;
+    margin: 0;
+    width: 100%;
+}
+
+/* User Section */
+.users-header{
+    display: flex;
+    flex-direction:column;
+    justify-content:center;
+}
+.top-bar-users{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+
+/* Container untuk profil */
+.profile-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #121212; /* Background yang gelap */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Gambar profil */
+.profile-image {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+   
+}
+
+.profile-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    margin: 20px;
+}
+
+.choose-file {
+    font-size: 14px;
+    color: #ddd;
+}
+
+/* Form dan keterangan */
+.profile-details {
+    flex-grow: 1;
+}
+
+.profile-details label {
+    display: block;
+    font-size: 14px;
+    color: #ddd;
+    margin-bottom: 5px;
+}
+
+.profile-input {
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+    color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #2a2d3a;
+    margin-bottom: 15px;
+}
+
+/* Tombol di user  */
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.btn {
+    padding: 8px 20px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    color: #fff;
+}
+.notification {
+    background-color: #ff4d4d; /* Background merah terang */
+    color: white; /* Teks berwarna putih */
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 20px; /* Jarak antara notifikasi dan bagian header lainnya */
+    border-radius: 5px; /* Sudut yang sedikit melengkung */
+    position: fixed;
+    top: 20px; /* Letakkan di atas halaman */
+    left: 50%;
+    transform: translateX(-50%); /* Posisikan di tengah secara horizontal */
+    width: 90%; /* Ukuran lebar 90% dari layar */
+    z-index: 9999; /* Pastikan berada di atas elemen lainnya */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Bayangan lembut */
+}
+a{
+    text-decoration: none;
+}
+@media (max-width: 600px) {
+    .notification {
+        width: 100%; /* Lebar 100% untuk perangkat mobile */
+        font-size: 14px; /* Ukuran font lebih kecil */
+    }
+    .container {
+        overflow-y: auto;
+        max-height: calc(100vh - 65px); /* Kurangi tinggi navbar dan tombol checkout */
+        }
+        .checkout-btn{
+            margin-bottom: 55px;
+        }
+}
