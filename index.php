@@ -39,7 +39,7 @@ include('php/config.php');
   <!-- Jumbotron -->
   <section class="jumbotron text-center bg-light py-5" id="custom-jumbotron"  style="background-image: url('index/foto.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
     <div class="container">
-      <h1 class="display-4 hidden">Welcome to Kala Senja</h1>
+      <h1 class="display-4 hidden">Welcome to Kala Senja JOSJISS AJAY SLEBEW</h1>
       <p class="lead hidden">Secangkir kenangan dalam setiap tegukan</p>
       <a href="view/menu_list.php" class="btn btn-primary btn-lg">Order Now</a>
     </div>
