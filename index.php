@@ -24,7 +24,7 @@ include('php/config.php');
       </button>
       <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
         <div class="navbar-nav ms-auto d-flex align-items-center">
-          <a class="nav-link active" href="#">Home</a>
+          <a class="nav-link active" href="#">Home Hoiiii</a>
           <a class="nav-link" href="#about">About</a>
           <a class="nav-link" href="#menu">Menu</a>
           <a class="nav-link" href="#contact">Contact</a>
@@ -55,7 +55,7 @@ include('php/config.php');
           <img src="index/about.jpg" class="img-fluid rounded-4" alt="Tentang Kami">
         </div>
         <div class="col-lg-7 text-start hidden">
-          <h4 class="fw-bold lh-2 mb-3">Coffee With a Touch of Love</h4>
+          <h4 class="fw-bold lh-2 mb-3">Coffee With a Touch of Love JOSJISS AJAY SLEBEW</h4>
           <p>Kala Senja Coffee menghadirkan lebih dari sekedar kopi. Kami membawa semangat kehangatan dan kebersamaan dalam setiap cangkirnya. Sejak pertama kali dibuka, kami telah berkomitmen untuk menawarkan pengalaman kopi yang tak hanya memanjakan lidah, tetapi juga menciptakan kenangan manis bagi setiap pelanggan. Dari biji kopi terbaik hingga penyajian yang penuh cinta, kami ada untuk menemani setiap momen berharga Anda.</p>
           <p>Di Kala Senja, kami percaya bahwa kopi lebih dari sekadar minuman—kopi adalah medium untuk berbagi cerita, tawa, dan momen istimewa. Setiap tegukan membawa kedamaian, setiap aroma mengundang nostalgia. Kami berkomitmen untuk membuat setiap kunjungan Anda menjadi sebuah pengalaman yang tak terlupakan.</p>
         </div>
